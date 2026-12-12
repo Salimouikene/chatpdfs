@@ -1,4 +1,4 @@
-# Talk2PDF
+# chatpds
 
 Chat with your documents using AI. Upload multiple PDFs, Word files, PowerPoint presentations, or plain text simultaneously and ask questions, get interactive quizzes, get summaries, detect AI-generated content, and extract key information across all your files — all powered by RAG (Retrieval-Augmented Generation).
 
